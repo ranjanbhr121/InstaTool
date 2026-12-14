@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InstaTools - Free Instagram Tools For Creators</title>
+<meta name="description" content="InstaTools - Free Instagram Name Generator, Bio Generator, Caption Generator, Hashtag Generator & Money Calculator">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3445591072896030" crossorigin="anonymous"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f0f0f;color:white}
+header{background:linear-gradient(90deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);padding:30px 15px;text-align:center}
+header h1{font-size:40px;color:white}
+header p{margin-top:8px;font-size:16px}
+.container{max-width:950px;margin:auto;padding:20px}
+.card{background:#1f1f1f;padding:22px;border-radius:16px;margin-bottom:22px}
+.card h2{color:#ff5ea8;margin-bottom:12px}
+.card p{color:#ccc;line-height:1.6}
+input,select,textarea{width:100%;padding:13px;border-radius:10px;border:none;margin:8px 0;font-size:15px;background:#2a2a2a;color:white}
+button{background:linear-gradient(90deg,#d62976,#962fbf);color:white;border:none;padding:13px 20px;border-radius:10px;font-size:16px;cursor:pointer;width:100%;margin-top:5px;font-weight:bold}
+button:hover{opacity:0.9}
+.result{background:#2a2a2a;padding:15px;border-radius:10px;margin-top:12px;white-space:pre-wrap;word-break:break-word;max-height:400px;overflow:auto;line-height:1.7}
+.name-box{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.name-box span{background:#333;padding:8px 12px;border-radius:20px;font-size:14px;cursor:pointer}
+.name-box span:hover{background:#d62976}
+.ad{background:#222;text-align:center;padding:15px;border-radius:12px;margin:20px 0;color:#888}
+footer{text-align:center;padding:25px;color:#888}
+footer a{color:#ff5ea8;text-decoration:none;margin:0 5px}
+.badge{background:#ff5ea8;color:white;padding:4px 10px;border-radius:20px;font-size:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+@media(max-width:600px){.grid{grid-template-columns:1fr} header h1{font-size:32px}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>InstaTools</h1>
+<p>Free Instagram Tools For Creators Worldwide - 100% Free, No Login</p>
+</header>
+
+<div class="container">
+
+<div class="ad">Advertisement</div>
+
+<!-- NAME GENERATOR -->
+<div class="card">
+<h2>🔥 <span class="badge">NEW</span> Cool Instagram Name Generator - 1000+ Names</h2>
+<p>Generate cool, stylish & unique Instagram usernames. Perfect for Gaming, Fashion, Travel, Fitness & more!</p>
+<input id="instaKw" placeholder="Enter a word... e.g. King, Queen, Beast, Gamer">
+<select id="instaStyle">
+<option value="cool">Cool Style</option>
+<option value="stylish">Stylish Style</option>
+<option value="pro">Pro / Brand Style</option>
+<option value="funny">Funny Style</option>
+</select>
+<button onclick="genInsta()">Generate 1000+ Names 🔥</button>
+<div style="margin-top:10px;display:flex;gap:10px">
+<button onclick="copyInsta()" style="background:#333">Copy All Names</button>
+<button onclick="genInsta()" style="background:#333">Shuffle Again 🔄</button>
+</div>
+<div id="instaOut" class="name-box">Your 1000+ cool names will appear here...</div>
+<div id="instaCount" style="margin-top:10px;color:#ff5ea8;font-weight:bold"></div>
+</div>
+
+<!-- BIO GENERATOR -->
+<div class="card">
+<h2>✍️ Instagram Bio Generator</h2>
+<p>Create attractive bio for your profile in 1 click!</p>
+<input id="bioName" placeholder="Your Name / Niche... e.g. Fitness, Travel, Gaming">
+<select id="bioStyle">
+<option value="cool">Cool Bio</option>
+<option value="pro">Professional Bio</option>
+<option value="funny">Funny Bio</option>
+<option value="love">Love Bio</option>
+</select>
+<button onclick="genBio()">Generate Bio</button>
+<div id="bioOut" class="result">Your bio will appear here...</div>
+</div>
+
+<!-- CAPTION GENERATOR -->
+<div class="card">
+<h2>💬 Caption Generator</h2>
+<p>Best captions for your photos & reels!</p>
+<input id="capTopic" placeholder="Photo topic... e.g. Beach, Gym, Food, Travel">
+<button onclick="genCap()">Generate Captions</button>
+<div id="capOut" class="result">Your captions will appear here...</div>
+</div>
+
+<!-- HASHTAG GENERATOR -->
+<div class="card">
+<h2>#️⃣ Hashtag Generator</h2>
+<p>Get viral hashtags to grow your reach!</p>
+<input id="hashTopic" placeholder="Topic... e.g. Travel, Fashion, Fitness">
+<button onclick="genHash()">Generate Hashtags</button>
+<div id="hashOut" class="result">Your hashtags will appear here...</div>
+</div>
+
+<!-- FOLLOWER CALCULATOR -->
+<div class="card">
+<h2>💰 Instagram Money Calculator</h2>
+<p>Check how much you can earn from Instagram!</p>
+<input id="followers" type="number" placeholder="Followers - e.g. 10000">
+<select id="niche">
+<option value="0.01">Normal Niche - $0.01 / Follower</option>
+<option value="0.03">Fitness / Fashion - $0.03 / Follower</option>
+<option value="0.05">Finance / Tech - $0.05 / Follower</option>
+</select>
+<button onclick="calcInsta()">Calculate Earning</button>
+<div id="instaMoney" class="result">Your earning will appear here...</div>
+</div>
+
+<div class="ad">Advertisement</div>
+
+<div class="card">
+<h2>🌍 Why InstaTools?</h2>
+<p>✅ 100% Free Tools<br>✅ No Login Needed<br>✅ Works Worldwide<br>✅ For New & Pro Creators<br>✅ Mobile Friendly</p>
+</div>
+
+</div>
+
+<footer>
+<a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy.html">Privacy Policy</a>
+<br><br>© 2026 InstaTools - Made For Creators Worldwide
+</footer>
+
+<script>
+let instaAll = [];
+function genInsta(){
+let kw = document.getElementById('instaKw').value.trim() || "King";
+let style = document.getElementById('instaStyle').value;
+let prefixes = ["its","real","the","mr","miss","official","iam","itz","x","the_real","iam_","its_","mr_","queen","king","princess","boss","legend","star","hero","gamer","pro","daily","vibes","official_"];
+let suffixes = [".official","_official",".x","_x",".vibes",".world",".life","_life",".lover",".king",".queen",".gaming",".07",".99","_07","_99",".in",".usa",".daily",".hub",".zone",".army",".squad",".club",".family","_yt",".yt",".reels",".viral",".trending",".love",".smile",".dream",".star",".boss"];
+instaAll = [];
+let used = new Set();
+let attempts = 0;
+while(instaAll.length < 1000 && attempts < 6000){
+attempts++;
+let p = prefixes[Math.floor(Math.random()*prefixes.length)];
+let s = suffixes[Math.floor(Math.random()*suffixes.length)];
+let num = Math.random() > 0.6 ? Math.floor(Math.random()*999) : "";
+let patterns = [`${p}${kw}${s}`,`${kw}${s}`,`${p}_${kw}`,`${kw}_${p}`,`${kw}${num}`,`${kw}.${p}`,`${p}.${kw}`,`${kw}x${s}`];
+let name = patterns[Math.floor(Math.random()*patterns.length)].toLowerCase().replace(/__+/g,"_");
+if(!used.has(name) && name.length > 3){used.add(name); instaAll.push(name);}
+}
+document.getElementById('instaOut').innerHTML = instaAll.map(n=>`<span onclick="copyOne('${n}')">${n}</span>`).join('');
+document.getElementById('instaCount').innerText = `✅ ${instaAll.length} Cool Names Generated! Click any name to copy.`;
+}
+function copyOne(n){navigator.clipboard.writeText(n); alert("Copied: "+n);}
+function copyInsta(){navigator.clipboard.writeText(instaAll.join(', ')); alert("All Names Copied!");}
+
+function genBio(){
+let n = document.getElementById('bioName').value || "Creator";
+let style = document.getElementById('bioStyle').value;
+let bios = [];
+if(style==="cool"){ bios = [`🔥 ${n} | Daily Vibes\n📍 India\n👇 Follow For More`, `✨ ${n} | Living My Dream\n💪 Motivation Daily\n📩 DM For Collab`, `🎬 ${n} | Content Creator\n❤️ Love To Create\n🔔 Turn On Notifications`]; }
+if(style==="pro"){ bios = [`${n} | Professional Creator\n📈 Helping You Grow\n📩 Business: DM Me`, `CEO | ${n}\n🌍 Worldwide Creator\n🔗 Link Below 👇`]; }
+if(style==="funny"){ bios = [`😂 ${n} | Professional Timepass\n🍕 Food Lover\n😎 Follow Karo, Pachtaoge Nahi`]; }
+if(style==="love"){ bios = [`❤️ ${n} | Spread Love\n🌸 Positive Vibes Only\n💌 DM Open`]; }
+document.getElementById('bioOut').innerText = bios.join('\n\n---\n\n');
+}
+function genCap(){
+let t = document.getElementById('capTopic').value || "Life";
+let caps = [`Living my best ${t} life ✨`,`${t} vibes only 🔥`,`This ${t} moment hits different ❤️`,`POV: You love ${t} 😍`,`${t} + Me = Perfect Combo 💯`,`Chasing ${t} dreams 🌍`,`Good vibes, ${t} life 😎`,`${t} diaries 📸`];
+document.getElementById('capOut').innerText = caps.join('\n\n');
+}
+function genHash(){
+let t = document.getElementById('hashTopic').value || "travel";
+let h = t.toLowerCase().replace(/ /g,'');
+document.getElementById('hashOut').innerText = `#${h} #${h}life #${h}lover #${h}vibes #${h}daily #instagood #viral #trending #reels #explorepage #instagram #love #photooftheday #instadaily #followme #reelsinstagram #instareels #viralreels`;
+}
+function calcInsta(){
+let f = parseFloat(document.getElementById('followers').value) || 0;
+let rate = parseFloat(document.getElementById('niche').value) || 0.01;
+let earn = f * rate;
+document.getElementById('instaMoney').innerText = `Followers: ${f.toLocaleString()}\nRate: $${rate} per follower\n\nPer Post Earning: $${earn.toFixed(2)}\nMonthly (4 Posts): $${(earn*4).toFixed(2)}\nYearly: $${(earn*4*12).toFixed(2)}`;
+}
+</script>
+</body>
+</html>
